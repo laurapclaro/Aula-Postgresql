@@ -22,3 +22,5 @@ def conectar():
     except Exception as erro:
         print(f"Erro de conexao {erro}")
         return None, None
+    
+    
