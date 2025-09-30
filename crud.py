@@ -6,10 +6,9 @@ def criar_aluno(nome, idade):
     if conexao:
         try:
             cursor.execute(
-                "INSERT INTO alunos (nome, idade) VALUES (%s, %s)",
-                (nome, idade)
+                "SELECT * FROM alunos ORDER BY id"
             )
-            conexao.commit()
+            return cursor.fetchall()
         except Exception as erro:
             print(f"Erro ao inserir {erro}")
         finally:
