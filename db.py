@@ -7,6 +7,8 @@ import os
 
 
 #carregar variaveis .env
+load_dotenv()
+
 params = {
     "dbname": os.getenv("DB_NAME"),
     "user": os.getenv("DB_USER"),
@@ -22,5 +24,7 @@ def conectar():
     except Exception as erro:
         print(f"Erro de conexao {erro}")
         return None, None
+    
+
     
     
